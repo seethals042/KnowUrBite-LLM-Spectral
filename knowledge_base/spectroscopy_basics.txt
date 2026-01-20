@@ -1,0 +1,3 @@
+Pure food samples show stable absorbance and low spectral variance.
+Adulteration usually causes reduced absorbance and increased variance.
+Spectral instability indicates compositional alteration.

@@ -1,0 +1,2 @@
+Pure honey has consistent absorbance due to sugar concentration.
+Water adulteration reduces absorbance and increases variance.

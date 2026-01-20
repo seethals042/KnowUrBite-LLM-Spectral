@@ -1,0 +1,2 @@
+Pure coconut milk has uniform spectral response.
+Dilution alters absorbance patterns and increases variance.
